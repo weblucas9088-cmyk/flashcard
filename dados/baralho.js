@@ -1,5 +1,5 @@
-const baralhos = [
+const baralho = [
     { id: 1, titulo: "JavaScript" },
     { id: 2, titulo: "Matemática" }
     ];
-    export default baralhos;
+    export default baralho;
